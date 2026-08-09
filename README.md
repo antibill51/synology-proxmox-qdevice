@@ -1,3 +1,5 @@
+
+
 # Proxmox QDevice for Synology (Docker)
 
 A lightweight, secure, and persistent **Corosync QNetd (QDevice)** container designed to run on a **Synology NAS** via Docker.
@@ -86,9 +88,10 @@ cd synology-proxmox-qdevice
 mkdir -p persistent_data
 ```
 
-2. Create `.env` file (from `.env.example`):
+2. Create `.env` file:
 ```bash
-cp .env.example .env
+# Manually create the configuration file
+touch .env
 ```
 
 3. Edit `.env` and set a strong password:
@@ -338,9 +341,10 @@ cd synology-proxmox-qdevice
 mkdir -p persistent_data
 ```
 
-2. Créer le fichier `.env` (depuis `.env.example`) :
+2. Créer le fichier `.env` :
 ```bash
-cp .env.example .env
+# Créez le fichier manuellement (aucun modèle .env.example n'est fourni)
+touch .env
 ```
 
 3. Éditer `.env` et définir un mot de passe fort :
